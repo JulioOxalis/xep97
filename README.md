@@ -1,10 +1,15 @@
 # XEP 97
 
-[Download XEP 97 1.4.0 for Android](./XEP%2097.apk)
+[Download XEP 97 1.4.1 for Android](./XEP%2097.apk)
 
 This signed release supports Android 8.0 and later. Open the APK on your phone to install or update XEP 97.
 
 ## What changed
+
+- Tap the sun or moon in the Home header to switch themes. Accent and background preferences remain in Settings.
+- Library and Search now have icons for every category, including the selected tab.
+
+## Mastering
 
 - Choose Original, Studio, Deep Bass, Immersive, Vocal Clarity or Night Mode. Reset all restores Studio with a 20 Hz low cut.
 - Automatic headroom reduces input gain when EQ boosts raise the signal. The response graph and stereo peak meters show how the settings affect playback.
@@ -30,5 +35,5 @@ This signed release supports Android 8.0 and later. Open the APK on your phone t
 ## Package
 
 - App ID `com.xep97.player`
-- Version `1.4.0` (build 7)
-- SHA-256 `9EBE7379E47905F5EE8C783B89FBA8399B9794DEF79BBC1E440333318AAFE0E7`
+- Version `1.4.1` (build 8)
+- SHA-256 `534BF6F150E754351BBCA83DFC34D05A2A1FB416B0237EBD4A4D356304A6FB2C`
