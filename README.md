@@ -1,10 +1,15 @@
 # XEP 97
 
-[Download XEP 97 1.4.1 for Android](./XEP%2097.apk)
+[Download XEP 97 1.4.2 for Android](./XEP%2097.apk)
 
 This signed release supports Android 8.0 and later. Open the APK on your phone to install or update XEP 97.
 
 ## What changed
+
+- Startup checks existing media permissions before showing the access button.
+- Appearance opens collapsed with a single chevron. The Home header switches themes.
+
+## Library and appearance
 
 - Tap the sun or moon in the Home header to switch themes. Accent and background preferences remain in Settings.
 - Library and Search now have icons for every category, including the selected tab.
@@ -35,5 +40,5 @@ This signed release supports Android 8.0 and later. Open the APK on your phone t
 ## Package
 
 - App ID `com.xep97.player`
-- Version `1.4.1` (build 8)
-- SHA-256 `534BF6F150E754351BBCA83DFC34D05A2A1FB416B0237EBD4A4D356304A6FB2C`
+- Version `1.4.2` (build 9)
+- SHA-256 `2D171438B8869CC05C8B949B2EBA23B31844D3627BA58166625E5A659F65719E`
